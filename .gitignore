@@ -1,0 +1,28 @@
+# Godot 4+
+.godot/
+*.translation
+
+# Export / builds
+export.cfg
+export_presets.cfg
+*.pck
+*.exe
+*.x86_64
+*.app
+*.dmg
+*.apk
+*.aab
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vs/
+.vscode/
+*.suo
+*.user
+*.userprefs
+*~
+*.swp
